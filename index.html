@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tachiso | Ceramic tableware, dinner sets and tea sets</title>
+<meta name="description" content="Tachiso ceramic dinner sets, tea and coffee sets, plates, platters, bowls and mugs, with cutlery and home decor to match. Order on WhatsApp.">
+<meta property="og:title" content="Tachiso ceramic tableware">
+<meta property="og:description" content="Dinner sets, tea sets, plates, bowls and mugs. Order on WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171016);--ink:light-dark(#21141d,#f1ebe6);--soft:light-dark(#6d5f68,#b9aab3);--stone:light-dark(#f1ece5,#231922);--line:light-dark(#e2dbd3,#3a2c37);--plum:#3b1d33;--teal:light-dark(#0b6f6a,#5fd0c6);--card:light-dark(#fff,#1f1620)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.note{background:var(--stone);font-size:14px;padding:8px max(5vw,16px);text-align:center}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:16px}
+.logo{font:600 30px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.14em;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:20px}nav a{text-decoration:none;padding:10px 0}nav a:hover{color:var(--teal)}
+.bag{border:1px solid var(--ink);background:none;border-radius:999px;min-height:44px;padding:0 16px;white-space:nowrap}
+.bag b{background:var(--teal);color:var(--bg);border-radius:999px;padding:1px 8px;margin-left:6px;font-weight:600}
+@media(max-width:760px){nav{display:none}}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--plum);color:#f6efe9}
+.hero div{padding:clamp(28px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero p{margin:0;max-width:34em;color:#e3d5dc}
+.hero img{width:100%;height:100%;max-height:560px;object-fit:cover}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{max-height:300px;order:-1}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:2px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500}
+.btn.alt{background:none;color:var(--ink)}
+.btn.wa{background:#128c4a;border-color:#128c4a;color:#fff}
+.hero .btn{background:#f6efe9;color:var(--plum);border-color:#f6efe9;align-self:flex-start}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.cats a{position:relative;text-decoration:none;color:#fff;aspect-ratio:4/5;overflow:hidden;background:var(--plum)}
+.cats img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cats a:hover img{transform:scale(1.04)}
+.cats span{position:absolute;inset:auto 0 0 0;padding:44px 14px 12px;background:linear-gradient(transparent,rgba(30,12,25,.82));font:600 22px/1.1 "Cormorant Garamond",Georgia,serif}
+.cats small{display:block;font:400 13px Jost,sans-serif;opacity:.9}
+.cats.six{grid-template-columns:repeat(3,minmax(0,1fr))}.cats.six a{aspect-ratio:4/3}
+@media(max-width:760px){.cats,.cats.six{grid-template-columns:repeat(2,minmax(0,1fr))}.cats.six a{aspect-ratio:1}}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.tools input,.tools select{min-height:44px;border:1px solid var(--line);background:var(--card);padding:0 12px;border-radius:2px;font-size:16px}
+.tools input{flex:1 1 220px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.chips button{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);background:none;border-radius:999px}
+.chips button[aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px 16px}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}}
+.card{text-decoration:none;display:block}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;background:var(--stone)}
+.card h3{font:500 16px/1.3 Jost,sans-serif;margin-top:10px}
+.sku{color:var(--soft);font-size:13px}
+.price b{font-weight:600}.price s{color:var(--soft);margin-left:6px;font-size:14px}
+.tc{display:inline-block;font-size:13px;border:1px solid var(--teal);color:var(--teal);padding:0 6px;border-radius:2px;margin-left:6px}
+.pd{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(18px,4vw,56px)}
+@media(max-width:760px){.pd{grid-template-columns:minmax(0,1fr)}}
+.pd .main{width:100%;max-height:640px;object-fit:contain;background:var(--stone)}
+.thumbs{display:flex;gap:8px;margin-top:8px}.thumbs button{padding:0;border:1px solid var(--line);background:none;width:72px;height:72px}.thumbs img{width:100%;height:100%;object-fit:cover}
+.pd .price{font-size:26px;margin:12px 0}
+.pd dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:18px 0;border-top:1px solid var(--line);padding-top:16px}
+.pd dt{color:var(--soft)}.pd dd{margin:0}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.back{display:inline-block;margin-bottom:16px;padding:10px 0}
+.stoneband{background:var(--stone)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(max-width:760px){.three{grid-template-columns:minmax(0,1fr)}}
+.three p{margin:8px 0 0;color:var(--soft)}
+.list li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.list{list-style:none;padding:0;margin:16px 0}.list img{width:64px;height:64px;object-fit:cover}.list span{flex:1}
+.list button{min-width:44px;min-height:44px;border:1px solid var(--line);background:none;border-radius:2px}
+footer{background:var(--plum);color:#e9dde3}footer a{color:#fff}footer .three p{color:#d9c9d1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="note">Order on WhatsApp: <a href="https://wa.me/919310022630" target="_blank" rel="noopener">+91 93100 22630</a>. We confirm the final price, stock and delivery in the chat.</div>
+<header><div class="wrap">
+<a class="logo" href="#home">TACHISO</a>
+<nav><a href="#shop">Shop all</a><a href="#dinner-sets">Dinner sets</a><a href="#tea-coffee-sets">Tea sets</a><a href="#plates-platters">Plates</a><a href="#bowls">Bowls</a><a href="#mugs">Mugs</a></nav>
+<button class="bag" id="bagbtn" type="button">Enquiry list<b id="bagn">0</b></button>
+</div></header>
+<main id="view"></main>
+<footer class="band"><div class="wrap three">
+<div><h3>Tachiso</h3><p>Imported ceramic tableware, cutlery and home accessories. Marketed by Decent Plastic, D8, Street No. 3, Mohan Garden, Uttam Nagar, New Delhi 110059.</p></div>
+<div><h3>Order and enquiries</h3><p>WhatsApp or call +91 93100 22630. Add pieces to your enquiry list and send it to us in one message.</p></div>
+<div><h3>For retailers</h3><p>Stores in Punjab, Haryana, Delhi and Uttar Pradesh can ask for the trade catalogue on WhatsApp.</p></div>
+</div></footer>
+<script src="data.js"></script>
+<script>
+{
+const T=window.TACHISO,items=T.items,cats=T.cats,view=document.getElementById('view');
+const WA='919310022630';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const rs=n=>'₹'+n.toLocaleString('en-IN');
+const slug=k=>cats[k].toLowerCase().replace(/ and /g,'-').replace(/\s+/g,'-');
+const bySlug=Object.fromEntries(Object.keys(cats).map(k=>[slug(k),k]));
+const pay=p=>p.price||p.mrp;
+const doubt=p=>p.confirm;
+const priceHtml=p=>`<span class="price"><b>${rs(pay(p))}</b>${p.price&&p.mrp?`<s>MRP ${rs(p.mrp)}</s>`:''}${doubt(p)?'<span class="tc">to confirm</span>':''}</span>`;
+const card=p=>`<a class="card" href="#p-${p.n}"><img loading="lazy" src="img/${p.n}.jpg" alt="${esc(p.name)}"><h3>${esc(p.name)}</h3><div class="sku">${esc(p.sku||'No code')}</div>${priceHtml(p)}</a>`;
+let bag=[];try{bag=JSON.parse(localStorage.getItem('tachiso-enquiry')||'[]').filter(n=>items.some(p=>p.n===n))}catch(e){}
+const save=()=>{try{localStorage.setItem('tachiso-enquiry',JSON.stringify(bag))}catch(e){}document.getElementById('bagn').textContent=bag.length};
+const waLink=list=>'https://wa.me/'+WA+'?text='+encodeURIComponent('Hello Tachiso, I would like to order:\n'+list.map(p=>'- '+p.name+(p.sku?' ('+p.sku+')':'')+' '+rs(pay(p))).join('\n'));
+let st={q:'',sort:'featured',cat:''};
+const feat={d:0,e:1,p:2,o:3,m:4,f:5,c:6,g:7,h:8,t:9,b:10,k:11,s:12},table='depomf',isT=p=>table.includes(p.cat);
+function listing(){
+  let l=items.filter(p=>(!st.cat||p.cat===st.cat)&&(!st.q||(p.name+' '+p.sku+' '+cats[p.cat]).toLowerCase().includes(st.q.toLowerCase())));
+  if(st.sort==='low')l.sort((a,b)=>pay(a)-pay(b));else if(st.sort==='high')l.sort((a,b)=>pay(b)-pay(a));else l.sort((a,b)=>feat[a.cat]-feat[b.cat]||b.n-a.n);
+  return l}
+function drawGrid(){const l=listing();document.getElementById('grid').innerHTML=l.map(card).join('')||'<p>No pieces match. Try another word.</p>';document.getElementById('count').textContent=l.length+(l.length===1?' piece':' pieces')}
+function shop(cat){
+  st.cat=cat||'';
+  view.innerHTML=`<section class="band"><div class="wrap"><h1>${cat?esc(cats[cat]):'All pieces'}</h1><p>${cat?esc(T.blurb[cat]):'The full Tachiso range, with the code and price of each piece.'}</p>
+  <div class="chips" id="chips"><button type="button" data-c="" aria-pressed="${!cat}">All</button>${Object.keys(cats).sort((a,b)=>feat[a]-feat[b]).map(k=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(cats[k])}</button>`).join('')}</div>
+  <div class="tools"><input id="q" type="search" placeholder="Search by name or code" aria-label="Search" value="${esc(st.q)}"><select id="sort" aria-label="Sort"><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></div>
+  <p class="sku" id="count"></p><div class="grid" id="grid"></div></div></section>`;
+  document.getElementById('sort').value=st.sort;drawGrid();
+  document.getElementById('q').oninput=e=>{st.q=e.target.value;drawGrid()};
+  document.getElementById('sort').onchange=e=>{st.sort=e.target.value;drawGrid()};
+  document.getElementById('chips').onclick=e=>{const b=e.target.closest('button');if(b)location.hash=b.dataset.c?slug(b.dataset.c):'shop'}}
+function home(){
+  const tile={d:1404,e:1120,p:1075,o:1111,m:1112,f:1043,c:164,g:0,h:132,t:11,b:19,k:22,s:133};
+  const tiles=ks=>ks.map(k=>`<a href="#${slug(k)}"><img loading="lazy" src="img/${tile[k]}.jpg" alt=""><span>${esc(cats[k])}<small>${items.filter(p=>p.cat===k).length} pieces</small></span></a>`).join('');
+  const pick=(k,n)=>items.filter(p=>p.cat===k).sort((a,b)=>pay(b)-pay(a)).slice(0,n);
+  const nT=items.filter(isT).length,sets=items.filter(p=>p.cat==='c'&&p.mrp>3000).slice(0,4);
+  view.innerHTML=`<section class="hero"><div><h1>Ceramic tableware for the family table and for guests</h1><p>${nT} dinner sets, tea sets, plates, bowls and mugs, with cutlery and home decor to match. Order on WhatsApp.</p><a class="btn" href="#dinner-sets">Shop dinner sets</a></div><img src="hero.jpg" alt="Tachiso teal ceramic coffee set on a wooden table"></section>
+  <section class="band"><div class="wrap"><h2>Shop tableware</h2><div class="cats six">${tiles([...table])}</div></div></section>
+  <section class="band stoneband"><div class="wrap"><h2>Dinner sets</h2><p>From 18 to 49 pieces, from ${rs(Math.min(...items.filter(p=>p.cat==='d').map(pay)))}.</p><div class="grid">${pick('d',4).map(card).join('')}</div><div class="row"><a class="btn alt" href="#dinner-sets">See all dinner sets</a></div></div></section>
+  <section class="band"><div class="wrap"><h2>Tea and coffee sets</h2><p>Tea sets with trays, cups with saucers and coffee sets, from ${rs(Math.min(...items.filter(p=>p.cat==='e').map(pay)))}.</p><div class="grid">${pick('e',4).map(card).join('')}</div><div class="row"><a class="btn alt" href="#tea-coffee-sets">See all tea and coffee sets</a></div></div></section>
+  <section class="band stoneband"><div class="wrap"><h2>Snack plates and platters</h2><p>${items.filter(p=>p.cat==='p').length} designs for serving guests.</p><div class="grid">${items.filter(p=>p.cat==='p').slice(20,28).map(card).join('')}</div><div class="row"><a class="btn alt" href="#plates-platters">See all plates and platters</a></div></div></section>
+  <section class="band"><div class="wrap"><h2>Cutlery, decor and home</h2><div class="cats">${tiles(Object.keys(cats).filter(k=>!table.includes(k)).sort((a,b)=>feat[a]-feat[b]))}</div><div class="grid" style="margin-top:26px">${sets.map(card).join('')}</div></div></section>
+  <section class="band stoneband"><div class="wrap three"><div><h3>Order on WhatsApp</h3><p>Add pieces to your enquiry list and send it in one message. We confirm stock, delivery and payment in the chat.</p></div><div><h3>Clear prices</h3><p>Every piece shows its code and price. Where a price is marked “to confirm”, ask us on WhatsApp before you order.</p></div><div><h3>Gifting</h3><p>Boxed tea sets, dry fruit sets and King and Queen cups for weddings and housewarmings.</p></div></div></section>`}
+function product(n){
+  const p=items.find(x=>x.n===n);if(!p)return shop();
+  const more=items.filter(x=>x.cat===p.cat&&x.n!==p.n).slice(0,4),inBag=bag.includes(p.n);
+  view.innerHTML=`<section class="band"><div class="wrap"><a class="back" href="#${slug(p.cat)}">Back to ${esc(cats[p.cat].toLowerCase())}</a><div class="pd"><div><img class="main" id="main" src="img/${p.imgs[0]}.jpg" alt="${esc(p.name)}">${p.imgs.length>1?`<div class="thumbs">${p.imgs.map(i=>`<button type="button" data-i="${i}" aria-label="Photo"><img src="img/${i}.jpg" alt=""></button>`).join('')}</div>`:''}</div>
+  <div><h1>${esc(p.name)}</h1><div class="sku">${esc(p.sku?'Code '+p.sku:'No code yet')}</div><div>${priceHtml(p)}</div><p class="sku">Inclusive of all taxes</p><p>${esc(T.blurb[p.cat])} ${esc(p.extra)}</p>
+  <div class="row"><button class="btn" id="add" type="button">${inBag?'In your enquiry list':'Add to enquiry list'}</button><a class="btn wa" href="${waLink([p])}" target="_blank" rel="noopener">Order on WhatsApp</a></div>
+  <dl><dt>Collection</dt><dd>${esc(cats[p.cat])}</dd><dt>Delivery</dt><dd>Confirmed on WhatsApp for your pincode</dd><dt>Brand</dt><dd>Tachiso</dd></dl></div></div></div></section>
+  <section class="band stoneband"><div class="wrap"><h2>More ${esc(cats[p.cat].toLowerCase())}</h2><div class="grid" style="margin-top:18px">${more.map(card).join('')}</div></div></section>`;
+  document.getElementById('add').onclick=e=>{if(!bag.includes(p.n))bag.push(p.n);save();e.target.textContent='In your enquiry list'};
+  const th=view.querySelector('.thumbs');if(th)th.onclick=e=>{const b=e.target.closest('button');if(b)document.getElementById('main').src='img/'+b.dataset.i+'.jpg'}}
+function enquiry(){
+  const l=bag.map(n=>items.find(p=>p.n===n)),tot=l.reduce((s,p)=>s+pay(p),0);
+  view.innerHTML=`<section class="band"><div class="wrap" style="max-width:760px"><h1>Your enquiry list</h1>${l.length?`<ul class="list">${l.map(p=>`<li><img src="img/${p.n}.jpg" alt=""><span><a href="#p-${p.n}">${esc(p.name)}</a><br><span class="sku">${esc(p.sku)}</span></span><b>${rs(pay(p))}</b><button type="button" data-n="${p.n}" aria-label="Remove ${esc(p.name)}">×</button></li>`).join('')}</ul><p><b>Total ${rs(tot)}</b>, before delivery.</p><div class="row"><a class="btn wa" href="${waLink(l)}" target="_blank" rel="noopener">Send list on WhatsApp</a><a class="btn alt" href="#shop">Keep browsing</a></div><p class="sku">Or message +91 93100 22630 with the product codes.</p>`:`<p>Your list is empty.</p><a class="btn" href="#shop">Shop all pieces</a>`}</div></section>`;
+  const ul=view.querySelector('.list');if(ul)ul.onclick=e=>{const b=e.target.closest('button');if(b){bag=bag.filter(n=>n!==+b.dataset.n);save();enquiry()}}}
+function route(){
+  const h=location.hash.slice(1);
+  if(/^p-\d+$/.test(h))product(+h.slice(2));else if(h==='shop')shop();else if(bySlug[h])shop(bySlug[h]);else if(h==='enquiry')enquiry();else home();
+  window.scrollTo(0,0)}
+document.getElementById('bagbtn').onclick=()=>{location.hash='enquiry'};
+addEventListener('hashchange',route);save();route();
+}
+</script>
+</body>
+</html>
