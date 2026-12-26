@@ -76,7 +76,20 @@ nav{display:flex;gap:20px}nav a{text-decoration:none;padding:10px 0}nav a:hover{
 .stoneband{background:var(--stone)}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 @media(max-width:760px){.three{grid-template-columns:minmax(0,1fr)}}
+.four{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .three p{margin:8px 0 0;color:var(--soft)}
+.ighead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}.ighead p{margin:8px 0 0}
+.ig{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:22px}
+.ig a{position:relative;overflow:hidden;background:var(--plum);aspect-ratio:3/4;color:#fff;text-decoration:none}
+.ig img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.ig a:hover img{transform:scale(1.04)}
+.ig span{position:absolute;inset:auto 0 0 0;padding:40px 12px 10px;background:linear-gradient(transparent,rgba(30,12,25,.85));font-size:15px;line-height:1.3}
+.ig .play span::before{content:"";display:inline-block;margin-right:8px;border:6px solid transparent;border-left:10px solid #fff;border-right:0;vertical-align:-1px}
+.igband{background:var(--plum);color:#f6efe9}.igband p{color:#e3d5dc}.igband .btn{border-color:#f6efe9;color:#f6efe9}.igband .ig a{background:#2a1224}
+@media(max-width:760px){.ig{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px)}.ig a{flex:0 0 62%;scroll-snap-align:start}}
+dialog{border:0;padding:0;width:min(420px,94vw);max-width:none;max-height:none;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(20,8,16,.75)}
+dialog iframe{display:block;border:0;width:100%;height:min(76vh,720px);background:#fff}
+.dbar{display:flex;align-items:center;justify-content:space-between;padding:6px 6px 6px 16px}.dbar button{min-width:44px;min-height:44px;border:0;background:none;font-size:26px;line-height:1}
 .list li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
 .list{list-style:none;padding:0;margin:16px 0}.list img{width:64px;height:64px;object-fit:cover}.list span{flex:1}
 .list button{min-width:44px;min-height:44px;border:1px solid var(--line);background:none;border-radius:2px}
@@ -88,15 +101,16 @@ footer{background:var(--plum);color:#e9dde3}footer a{color:#fff}footer .three p{
 <div class="note">Order on WhatsApp: <a href="https://wa.me/919310022630" target="_blank" rel="noopener">+91 93100 22630</a>. We confirm the final price, stock and delivery in the chat.</div>
 <header><div class="wrap">
 <a class="logo" href="#home">TACHISO</a>
-<nav><a href="#shop">Shop all</a><a href="#dinner-sets">Dinner sets</a><a href="#tea-coffee-sets">Tea sets</a><a href="#plates-platters">Plates</a><a href="#bowls">Bowls</a><a href="#mugs">Mugs</a></nav>
+<nav><a href="#shop">Shop all</a><a href="#dinner-sets">Dinner sets</a><a href="#tea-coffee-sets">Tea sets</a><a href="#plates-platters">Plates</a><a href="#bowls">Bowls</a><a href="#mugs">Mugs</a><a href="https://www.instagram.com/tachiso.co/" target="_blank" rel="noopener">Instagram</a></nav>
 <button class="bag" id="bagbtn" type="button">Enquiry list<b id="bagn">0</b></button>
 </div></header>
 <main id="view"></main>
 <footer class="band"><div class="wrap three">
 <div><h3>Tachiso</h3><p>Imported ceramic tableware, cutlery and home accessories. Marketed by Decent Plastic, D8, Street No. 3, Mohan Garden, Uttam Nagar, New Delhi 110059.</p></div>
-<div><h3>Order and enquiries</h3><p>WhatsApp or call +91 93100 22630. Add pieces to your enquiry list and send it to us in one message.</p></div>
+<div><h3>Order and enquiries</h3><p>WhatsApp or call +91 93100 22630. Add pieces to your enquiry list and send it to us in one message.</p><p>See new pieces first on <a href="https://www.instagram.com/tachiso.co/" target="_blank" rel="noopener">Instagram @tachiso.co</a>.</p></div>
 <div><h3>For retailers</h3><p>Stores in Punjab, Haryana, Delhi and Uttar Pradesh can ask for the trade catalogue on WhatsApp.</p></div>
 </div></footer>
+<dialog id="igbox" aria-label="Instagram post"><div class="dbar"><a id="iglink" target="_blank" rel="noopener">Open in Instagram</a><button type="button" aria-label="Close">×</button></div><div id="igframe"></div></dialog>
 <script src="data.js"></script>
 <script>
 {
@@ -110,6 +124,10 @@ const pay=p=>p.price||p.mrp;
 const doubt=p=>p.confirm;
 const priceHtml=p=>`<span class="price"><b>${rs(pay(p))}</b>${p.price&&p.mrp?`<s>MRP ${rs(p.mrp)}</s>`:''}${doubt(p)?'<span class="tc">to confirm</span>':''}</span>`;
 const card=p=>`<a class="card" href="#p-${p.n}"><img loading="lazy" src="img/${p.n}.jpg" alt="${esc(p.name)}"><h3>${esc(p.name)}</h3><div class="sku">${esc(p.sku||'No code')}</div>${priceHtml(p)}</a>`;
+const IG='https://www.instagram.com/';
+// Posts shown on the home page: [post code, reel or p, caption]. The cover is insta/<post code>.jpg.
+const posts=[['Dd8epTID2Gc','reel','Corporate and festive gifting'],['DhDS416EQeH','p','Ripples and a touch of gold'],['DgsA7V6h2VM','reel','Dine beyond ordinary'],['DgpVQhEFypR','p','A new look for everyday meals'],['DhP27X8RMuT','reel','Two ceramic soup sets for winter']];
+const igTiles=()=>posts.map(([c,k,t])=>`<a href="${IG+k}/${c}/" target="_blank" rel="noopener" data-embed="${IG+k}/${c}/embed/"${k==='reel'?' class="play"':''}><img loading="lazy" src="insta/${c}.jpg" alt=""><span>${esc(t)}</span></a>`).join('');
 let bag=[];try{bag=JSON.parse(localStorage.getItem('tachiso-enquiry')||'[]').filter(n=>items.some(p=>p.n===n))}catch(e){}
 const save=()=>{try{localStorage.setItem('tachiso-enquiry',JSON.stringify(bag))}catch(e){}document.getElementById('bagn').textContent=bag.length};
 const waLink=list=>'https://wa.me/'+WA+'?text='+encodeURIComponent('Hello Tachiso, I would like to order:\n'+list.map(p=>'- '+p.name+(p.sku?' ('+p.sku+')':'')+' '+rs(pay(p))).join('\n'));
@@ -139,9 +157,10 @@ function home(){
   <section class="band"><div class="wrap"><h2>Shop tableware</h2><div class="cats six">${tiles([...table])}</div></div></section>
   <section class="band stoneband"><div class="wrap"><h2>Dinner sets</h2><p>From 18 to 49 pieces, from ${rs(Math.min(...items.filter(p=>p.cat==='d').map(pay)))}.</p><div class="grid">${pick('d',4).map(card).join('')}</div><div class="row"><a class="btn alt" href="#dinner-sets">See all dinner sets</a></div></div></section>
   <section class="band"><div class="wrap"><h2>Tea and coffee sets</h2><p>Tea sets with trays, cups with saucers and coffee sets, from ${rs(Math.min(...items.filter(p=>p.cat==='e').map(pay)))}.</p><div class="grid">${pick('e',4).map(card).join('')}</div><div class="row"><a class="btn alt" href="#tea-coffee-sets">See all tea and coffee sets</a></div></div></section>
+  <section class="band igband"><div class="wrap"><div class="ighead"><div><h2>From our Instagram</h2><p>Watch our newest pieces on the table.</p></div><a class="btn alt" href="${IG}tachiso.co/" target="_blank" rel="noopener">Follow @tachiso.co</a></div><div class="ig">${igTiles()}</div></div></section>
   <section class="band stoneband"><div class="wrap"><h2>Snack plates and platters</h2><p>${items.filter(p=>p.cat==='p').length} designs for serving guests.</p><div class="grid">${items.filter(p=>p.cat==='p').slice(20,28).map(card).join('')}</div><div class="row"><a class="btn alt" href="#plates-platters">See all plates and platters</a></div></div></section>
   <section class="band"><div class="wrap"><h2>Cutlery, decor and home</h2><div class="cats">${tiles(Object.keys(cats).filter(k=>!table.includes(k)).sort((a,b)=>feat[a]-feat[b]))}</div><div class="grid" style="margin-top:26px">${sets.map(card).join('')}</div></div></section>
-  <section class="band stoneband"><div class="wrap three"><div><h3>Order on WhatsApp</h3><p>Add pieces to your enquiry list and send it in one message. We confirm stock, delivery and payment in the chat.</p></div><div><h3>Clear prices</h3><p>Every piece shows its code and price. Where a price is marked “to confirm”, ask us on WhatsApp before you order.</p></div><div><h3>Gifting</h3><p>Boxed tea sets, dry fruit sets and King and Queen cups for weddings and housewarmings.</p></div></div></section>`}
+  <section class="band stoneband"><div class="wrap three four"><div><h3>Order on WhatsApp</h3><p>Add pieces to your enquiry list and send it in one message. We confirm stock, delivery and payment in the chat.</p></div><div><h3>Visit our store</h3><p>Shop No. 33 and 34 (back side basement), Tip Top Market, Karol Bagh, New Delhi 110005. Phone 011 45510630.</p></div><div><h3>Clear prices</h3><p>Every piece shows its code and price. Where a price is marked “to confirm”, ask us on WhatsApp before you order.</p></div><div><h3>Gifting</h3><p>Boxed tea sets, dry fruit sets and King and Queen cups for weddings and housewarmings.</p></div></div></section>`}
 function product(n){
   const p=items.find(x=>x.n===n);if(!p)return shop();
   const more=items.filter(x=>x.cat===p.cat&&x.n!==p.n).slice(0,4),inBag=bag.includes(p.n);
@@ -160,6 +179,11 @@ function route(){
   const h=location.hash.slice(1);
   if(/^p-\d+$/.test(h))product(+h.slice(2));else if(h==='shop')shop();else if(bySlug[h])shop(bySlug[h]);else if(h==='enquiry')enquiry();else home();
   window.scrollTo(0,0)}
+const box=document.getElementById('igbox'),frame=document.getElementById('igframe');
+view.addEventListener('click',e=>{const a=e.target.closest('[data-embed]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||!box.showModal)return;e.preventDefault();
+  document.getElementById('iglink').href=a.href;frame.innerHTML=`<iframe src="${a.dataset.embed}" title="Instagram post" allow="autoplay; encrypted-media; fullscreen"></iframe>`;box.showModal()});
+box.onclick=e=>{if(e.target===box||e.target.closest('button'))box.close()};
+box.onclose=()=>{frame.innerHTML=''};
 document.getElementById('bagbtn').onclick=()=>{location.hash='enquiry'};
 addEventListener('hashchange',route);save();route();
 }
