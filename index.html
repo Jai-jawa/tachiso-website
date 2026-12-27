@@ -30,9 +30,11 @@ header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px so
 header .wrap{display:flex;align-items:center;gap:16px}
 .logo{font:600 30px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.14em;text-decoration:none;margin-right:auto}
 nav{display:flex;gap:20px}nav a{text-decoration:none;padding:10px 0}nav a:hover{color:var(--teal)}
+.igicon{display:grid;place-items:center;width:44px;height:44px;flex:none}.igicon:hover{color:var(--teal)}
 .bag{border:1px solid var(--ink);background:none;border-radius:999px;min-height:44px;padding:0 16px;white-space:nowrap}
 .bag b{background:var(--teal);color:var(--bg);border-radius:999px;padding:1px 8px;margin-left:6px;font-weight:600}
-@media(max-width:760px){nav{display:none}}
+@media(max-width:760px){nav{display:none}header .wrap{gap:8px}}
+@media(max-width:400px){.logo{font-size:24px;letter-spacing:.1em}.bag{padding:0 12px;font-size:15px}}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--plum);color:#f6efe9}
 .hero div{padding:clamp(28px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:18px}
 .hero p{margin:0;max-width:34em;color:#e3d5dc}
@@ -98,16 +100,17 @@ footer{background:var(--plum);color:#e9dde3}footer a{color:#fff}footer .three p{
 </style>
 </head>
 <body>
-<div class="note">Order on WhatsApp: <a href="https://wa.me/919310022630" target="_blank" rel="noopener">+91 93100 22630</a>. We confirm the final price, stock and delivery in the chat.</div>
+<div class="note">Order on WhatsApp: <a href="https://wa.me/919310022630" target="_blank" rel="noopener">+91 93100 22630</a>. Follow us on Instagram: <a href="https://www.instagram.com/tachiso.co/" target="_blank" rel="noopener">@tachiso.co</a></div>
 <header><div class="wrap">
 <a class="logo" href="#home">TACHISO</a>
-<nav><a href="#shop">Shop all</a><a href="#dinner-sets">Dinner sets</a><a href="#tea-coffee-sets">Tea sets</a><a href="#plates-platters">Plates</a><a href="#bowls">Bowls</a><a href="#mugs">Mugs</a><a href="https://www.instagram.com/tachiso.co/" target="_blank" rel="noopener">Instagram</a></nav>
+<nav><a href="#shop">Shop all</a><a href="#dinner-sets">Dinner sets</a><a href="#tea-coffee-sets">Tea sets</a><a href="#plates-platters">Plates</a><a href="#bowls">Bowls</a><a href="#mugs">Mugs</a></nav>
+<a class="igicon" href="https://www.instagram.com/tachiso.co/" target="_blank" rel="noopener" aria-label="Tachiso on Instagram" title="Tachiso on Instagram"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
 <button class="bag" id="bagbtn" type="button">Enquiry list<b id="bagn">0</b></button>
 </div></header>
 <main id="view"></main>
 <footer class="band"><div class="wrap three">
 <div><h3>Tachiso</h3><p>Imported ceramic tableware, cutlery and home accessories. Marketed by Decent Plastic, D8, Street No. 3, Mohan Garden, Uttam Nagar, New Delhi 110059.</p></div>
-<div><h3>Order and enquiries</h3><p>WhatsApp or call +91 93100 22630. Add pieces to your enquiry list and send it to us in one message.</p><p>See new pieces first on <a href="https://www.instagram.com/tachiso.co/" target="_blank" rel="noopener">Instagram @tachiso.co</a>.</p></div>
+<div><h3>Order and enquiries</h3><p>WhatsApp or call +91 93100 22630. Add pieces to your enquiry list and send it to us in one message. We confirm the final price, stock and delivery in the chat.</p><p>See new pieces first on <a href="https://www.instagram.com/tachiso.co/" target="_blank" rel="noopener">Instagram @tachiso.co</a>.</p></div>
 <div><h3>For retailers</h3><p>Stores in Punjab, Haryana, Delhi and Uttar Pradesh can ask for the trade catalogue on WhatsApp.</p></div>
 </div></footer>
 <dialog id="igbox" aria-label="Instagram post"><div class="dbar"><a id="iglink" target="_blank" rel="noopener">Open in Instagram</a><button type="button" aria-label="Close">×</button></div><div id="igframe"></div></dialog>
